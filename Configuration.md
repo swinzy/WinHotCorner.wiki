@@ -43,4 +43,6 @@ Below is a table of possible configuration items and their descriptions:
 | `DisableWhenMouseDown`  | Whether it should NOT trigger when mouse keys are pressed                | true/false                          | `true`        |
 
 > [!NOTE]
-> Failure to comply with the correct format will result in reverting to default configuration.
+> If you do not need to configure for an item, you do not need to include it in the configuration file. The system will automatically load its default value upon loading the configuration file.
+>
+> However, failure to comply with the correct format will result in reverting to default configuration.
